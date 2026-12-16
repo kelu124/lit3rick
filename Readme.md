@@ -1,3 +1,17 @@
+[![OSHWA FR000016](https://img.shields.io/badge/OSHW-FR000016-blue.svg)](https://certification.oshwa.org/fr000016.html)
+[![Hardware license: TAPR OHL](https://img.shields.io/badge/hardware-TAPR--OHL--1.0-blue.svg)](TAPR.txt)
+[![Software license: GPL v3+](https://img.shields.io/badge/software-GPL--3.0--or--later-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
+[![Docs license: CC BY-SA 3.0](https://img.shields.io/badge/docs-CC--BY--SA--3.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/3.0/)
+
+[![Latest release](https://img.shields.io/github/v/release/kelu124/lit3rick?label=release)](https://github.com/kelu124/lit3rick/releases/latest)
+
+[![Website: un0rick.cc](https://img.shields.io/badge/website-un0rick.cc-green.svg)](https://un0rick.cc)
+[![Documentation](https://img.shields.io/badge/documentation-lit3--32-green.svg)](https://un0rick.cc/lit3-32)
+[![Email: kelu@un0rick.cc](https://img.shields.io/badge/email-kelu%40un0rick.cc-informational.svg)](mailto:kelu@un0rick.cc)
+[![un0rick.cc Matrix](https://img.shields.io/badge/un0rick.cc-Matrix-black.svg?logo=matrix)](https://matrix.to/#/!dEbJSiragnEvzVBdUa:matrix.org?via=matrix.org)
+[![OSII Matrix](https://img.shields.io/badge/OSII-Matrix-black.svg?logo=matrix)](https://matrix.to/#/#osii-ultrasound:matrix.org)
+[![Buy on Tindie](https://img.shields.io/badge/Tindie-store-17aeb9.svg)](https://www.tindie.com/stores/kelu124/)
+
 ![GitHub repo size](https://img.shields.io/github/repo-size/kelu124/lit3rick?style=plastic)
 ![GitHub language count](https://img.shields.io/github/languages/count/kelu124/lit3rick?style=plastic)
 ![GitHub top language](https://img.shields.io/github/languages/top/kelu124/lit3rick?style=plastic)
